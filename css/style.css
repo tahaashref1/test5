@@ -1,0 +1,102 @@
+body{
+    background-image: url(/images/pattern-background-desktop.svg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.content{
+    background-color: hsl(225, 100%, 98%);
+    width: 400px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-radius: 20px;
+}
+.big{
+    width: 100%;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+}
+.para{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+h1{
+    color: hsl(223, 47%, 23%);
+}
+.bigp{
+    color: hsl(224, 23%, 55%);
+    margin-top: 0;
+    white-space: pre-wrap;
+}
+.price{
+    display: flex;
+    height: 65px;
+    width: 75%;
+    background-color:hsl(211, 23%, 82%);
+    border-radius: 20px;
+    justify-content: space-around;
+    margin-bottom: 20px;
+}
+.part1{
+    display: flex;
+    justify-content: space-around;
+    width: 200px;
+}
+.song{
+    width: 40px;
+    height: 40px;
+    margin-bottom: 0;
+    margin-top: 15px;
+    background-color: hsl(225, 100%, 94%);
+    border-radius: 100px;
+}
+h3{
+    margin-top: 6px;
+}
+.change{
+    color: hsl(245, 75%, 52%);
+    margin-bottom: 0;
+    margin-top: 30px;
+}
+.change:hover{
+    text-decoration: none;
+}
+.pri{
+    margin-top: 0;
+    color:hsl(224, 23%, 55%);
+}
+.part{
+    display: flex;
+    flex-direction: column;
+}
+.process{
+    margin: 20px;
+}
+.pro{
+    background: hsl(245, 75%, 52%);
+    color:  hsl(225, 100%, 98%);
+    text-decoration: none;
+    padding: 10px;
+    border-radius: 15px;
+}
+.pro:hover{
+    transform: scale();
+    transition: 0.5s;
+}
+.cancel{
+    margin: 20px;
+}
+.can{
+    text-decoration: none;
+    color:hsl(224, 23%, 55%);
+    font-weight: 600;
+}
+.can:hover{
+    color: hsl(223, 47%, 23%);
+}
